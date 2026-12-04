@@ -104,6 +104,31 @@ R26 wrapper does not authorize a walking `run`. Start with the
 [`r26_imu.example.json` reference](https://github.com/Auspr7ng/sundayA1-Rollout/blob/codex/r26-jetson-rollout/r26_imu.example.json)
 and the runtime's `r26_rollout.py` checks before any motor-output plan.
 
+### Separate R26 motor-code handoff for Jaeun
+
+The [experimental R26 Jetson branch](https://github.com/Auspr7ng/sundayA1-Rollout/tree/codex/r26-jetson-rollout)
+is also relevant to a policy/IMU review. It is a separate repository and is
+**not** one of the four Xbox hand-control files above:
+
+| File | What Jaeun should inspect |
+| --- | --- |
+| [`r26_rollout.py`](https://github.com/Auspr7ng/sundayA1-Rollout/blob/codex/r26-jetson-rollout/r26_rollout.py) | R26 observation construction, IMU adapter, policy inference, `shadow` mode, and the explicitly gated `run` mode that can command 22 motors. |
+| [`r26_home.py`](https://github.com/Auspr7ng/sundayA1-Rollout/blob/codex/r26-jetson-rollout/r26_home.py) | Supervised, slow return to the captured Home pose. |
+| [`r26_servo_audit.py`](https://github.com/Auspr7ng/sundayA1-Rollout/blob/codex/r26-jetson-rollout/r26_servo_audit.py) | Read-only check of the servos' stored limits; added after the motor tests and not yet run on the robot. |
+| [`docs/R26_JETSON.md`](https://github.com/Auspr7ng/sundayA1-Rollout/blob/codex/r26-jetson-rollout/docs/R26_JETSON.md) | Full setup assumptions, test history, log names, and open issues. |
+
+This code **did command motors** during short tests with the robot suspended:
+two seconds at `stop`, two and six seconds at `forward 0.06 m/s`. Those tests
+completed; they do not establish ground walking. A `forward 0.20 m/s` retry
+stopped around 4.5 seconds after the right knee's goal-to-encoder lag exceeded
+the 220-tick guard (about 229 ticks in the log). The later optional
+`--adaptive-tracking` change and servo audit passed offline checks but have
+**not** been uploaded to Jetson or tested on the motors. The robot-specific
+`r26_imu.json` is deliberately untracked; the published example is not a
+verified replacement. For Jaeun, share this branch as the experimental
+starting point and the linked test history, rather than describing it as a
+validated walking controller.
+
 ## What was verified and what remains open
 
 - The Xbox paired wirelessly to the Jetson and the button codes above were
@@ -116,8 +141,9 @@ and the runtime's `r26_rollout.py` checks before any motor-output plan.
 - Intermittent servo communication/readback errors (`-6`/`-7`) occurred in
   earlier runs. One left torque-off readback failed once and succeeded on
   retry. This is not a long-duration reliability certification.
-- No walking motor-output test is established by these files. IMU calibration
-  and any prior right-elbow/mechanical concern should be checked independently.
+- No walking motor-output test is established by these four Xbox files. IMU
+  calibration and any prior right-elbow/mechanical concern should be checked
+  independently.
 
-The labeled controller map shows the live **hand** controls. The R26 walking-policy shadow
-path is separate and has no motor output.
+The labeled controller map shows the live **hand** controls. The R26
+walking-policy shadow path is separate and has no motor output.
