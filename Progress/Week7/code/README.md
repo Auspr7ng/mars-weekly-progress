@@ -116,6 +116,12 @@ Keep local runs, caches, virtual environments and transient logs out of Git.
 Publish selected checkpoints with source hashes, interface metadata and
 independent results rather than every training snapshot.
 
+## Jetson Xbox handoff
+
+The tested controller scripts and the labeled controller map are organized in
+[Week8](../../Week8/README.md). Week8 identifies the read-only Xbox input,
+R26 shadow wrapper and live hand-motor programs separately.
+
 ## Companion reference experiment and additional checks
 
 `start_round5.bat` reproduces the bounded 35 mm reference experiment from

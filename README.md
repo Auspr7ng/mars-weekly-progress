@@ -17,8 +17,13 @@ matrices and native-physics/export checks. The measured progress candidate is
 Round 4 checkpoint 600; later checkpoint regressions are documented.
 R25-300 remains the accepted baseline.
 The current IMU is LSM6DSV16X; Moon's historical R25 runner needs a new driver
-and the new policy interface before any Week7 hardware use.
+and the new policy interface before walking motor output.
 Start at the [Week 7 guide](Progress/Week7/README.md).
+
+Week 8 organizes the Jetson Xbox files used for the suspended left/right hand
+tests and separates them from the no-motor R26 walking-policy shadow input.
+It includes a labeled Xbox controller map and a handoff for Jaeun. Start at the
+[Week 8 controller handoff](Progress/Week8/README.md).
 
 ## Weeks
 
@@ -31,6 +36,7 @@ Start at the [Week 7 guide](Progress/Week7/README.md).
 | Week 5 | [Xbox control, tactile research, and cart validation](Progress/Week5/README.md) | [Weekly slides](Progress/Week5/Weekly_Progress_2026-11-12_Xbox_Tactile_Cart.pptx), [tactile plan](Progress/Week5/research/Foot_Tactile_Research_Plan.md), and [cart report](Progress/Week5/cart_validation/Validation_Report.md) |
 | Week 6 | [Xbox walking/arms/hands and Jetson shadow input](Progress/Week6/code/README.md) | [Bench/controller progress](Progress/Week6/progress/README.md) and [arm training plan](Progress/Week6/Arm_Control_Plan.md) |
 | Week 7 | [R26 reference-conditioned training](Progress/Week7/code/README.md) | [Training progress](Progress/Week7/progress/README.md) and [checks/results](Progress/Week7/results/README.md) |
+| Week 8 | [Jetson Xbox controller and handoff](Progress/Week8/README.md) | [Labeled controller map](Progress/Week8/docs/xbox_controller_button_map.png) and [file checksums](Progress/Week8/code/SHA256SUMS) |
 
 Weeks 1 and 2 separate runnable scripts in `code/` from reports in `progress/`. Week 3 keeps `start_demo.bat`, the README, report, slides, and selected media together, with implementation in `code/` and saved evidence in `results/`.
 
