@@ -29,6 +29,11 @@ Week 9 contains the December 10 two-week report, with embedded Xbox arm/hand
 and guarded rollout videos, plus a current-versus-proposed R26 observation
 comparison. Start at the [Week 9 report](Progress/Week9/README.md).
 
+Week 10 defines the hardware-matched R26 training and evaluation plan for a
+Windows GPU or Gilbreth run. It specifies the proposed 445-input actor,
+Xbox arm references, interface parity checks and candidate gates. Start at the
+[Week 10 training plan](Progress/Week10/README.md).
+
 ## Weeks
 
 | Week | Code | Progress |
@@ -42,6 +47,7 @@ comparison. Start at the [Week 9 report](Progress/Week9/README.md).
 | Week 7 | [R26 reference-conditioned training](Progress/Week7/code/README.md) | [Training progress](Progress/Week7/progress/README.md) and [checks/results](Progress/Week7/results/README.md) |
 | Week 8 | [Jetson Xbox controller and handoff](Progress/Week8/README.md) | [Labeled controller map](Progress/Week8/docs/xbox_controller_button_map.png) and [file checksums](Progress/Week8/code/SHA256SUMS) |
 | Week 9 | [Video-deck build script](Progress/Week9/progress/build_report_with_videos.cjs) | [Report, videos, and build instructions](Progress/Week9/progress/README.md) |
+| Week 10 | [Hardware-matched training plan](Progress/Week10/Training_Plan.md) | Planning only; results pending |
 
 Weeks 1 and 2 separate runnable scripts in `code/` from reports in `progress/`. Week 3 keeps `start_demo.bat`, the README, report, slides, and selected media together, with implementation in `code/` and saved evidence in `results/`.
 
