@@ -147,3 +147,9 @@ validated walking controller.
 
 The labeled controller map shows the live **hand** controls. The R26
 walking-policy shadow path is separate and has no motor output.
+
+## December 10 report
+
+The [two-week presentation with embedded arm and rollout videos](../Week9/progress/README.md)
+records the later simulation-to-real comparison and supervised hardware tests.
+Its training proposal is not a validated or deployed policy.
