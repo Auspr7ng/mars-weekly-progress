@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "probes": 257,
+  "max_abs_errors_vs_official_rsl_actor": {
+    "numpy": 7.152557373046875e-07,
+    "torchscript": 0.0,
+    "onnx_reference": 7.152557373046875e-07
+  },
+  "tolerance": 2e-05,
+  "normalization_included": true,
+  "scope": "Numerical inference parity; original motion/foot rollouts are separate evidence"
+}
