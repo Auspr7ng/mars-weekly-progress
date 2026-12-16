@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "input_dim": 445,
+  "output_dim": 22,
+  "max_abs_error": 0.0,
+  "checkpoint_sha256": "1dec7da1f252b5adbe3b71a20ec22730b45fdfa9f44ee237a9a771a0222b8ecd"
+}

@@ -1,0 +1,2983 @@
+{
+  "checkpoint": "D:\\robotics\\mars-weekly-progress\\Progress\\Week10\\runs\\r27_moving_home_recovery_20261212_01\\round4_segment2\\model_199.pt",
+  "task_version": "sunday.week10.r27.observable.v1",
+  "moving_arms": true,
+  "robustness": 0.0,
+  "noise_profile": "mixture_v2",
+  "sensor_noise_off": false,
+  "bypass_sensor_terms": [],
+  "foot_safety_required": true,
+  "foot_safety_contract": {
+    "version": "r27.foot_safety.v1",
+    "minimum_gap_m": 0.02,
+    "maximum_mean_inward_deg": 3.0,
+    "maximum_inward_deg": 8.0,
+    "maximum_contact_steps": 0,
+    "maximum_crossing_steps": 0,
+    "gap_definition": "Signed conservative SAT separation of the two existing oriented foot collision boxes sampled every20ms",
+    "contact_definition": "Dedicated foot-pair sensor, including all10 physics substeps; native contacts checked each substep",
+    "angle_definition": "Inward toe yaw relative to body plus commanded foot-turn trajectory, after settling"
+  },
+  "diagnostic_only": false,
+  "state_traces": [],
+  "training_round": 1,
+  "randomized_start_phase": false,
+  "seed": 2742,
+  "seconds": 12.0,
+  "cases": [
+    {
+      "pose": "home",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024495188146829605,
+        "worst_trial_mean_inward_deg": 0.5155277848243713,
+        "maximum_inward_deg": 3.0278804302215576,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024703599512577057,
+            "minimum_gap_segment_time_s": 2.0199999809265137,
+            "mean_inward_left_right_deg": [
+              0.21308670938014984,
+              0.501952052116394
+            ],
+            "maximum_inward_deg": 2.911620616912842,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024634085595607758,
+            "minimum_gap_segment_time_s": 2.0199999809265137,
+            "mean_inward_left_right_deg": [
+              0.21373480558395386,
+              0.5078425407409668
+            ],
+            "maximum_inward_deg": 2.9372096061706543,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024495188146829605,
+            "minimum_gap_segment_time_s": 2.0199999809265137,
+            "mean_inward_left_right_deg": [
+              0.21372833847999573,
+              0.5145527124404907
+            ],
+            "maximum_inward_deg": 3.0278804302215576,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02454434707760811,
+            "minimum_gap_segment_time_s": 2.0199999809265137,
+            "mean_inward_left_right_deg": [
+              0.21322181820869446,
+              0.5155277848243713
+            ],
+            "maximum_inward_deg": 3.0230140686035156,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.013090739026665688,
+      "mean_support_time_left_right_s_after_settle": [
+        7.059994220733643,
+        6.679994583129883
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6660338640213013,
+        0.6301850080490112
+      ],
+      "mean_per_trial_support_duty_difference": 0.03584885597229004,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        154.03671264648438,
+        144.56417846679688
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5158615708351135,
+        0.48413845896720886
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.03172311186790466,
+      "mean_signed_body_roll_deg": -0.7639009356498718,
+      "mean_body_roll_rms_deg": 3.230701208114624,
+      "max_absolute_body_roll_deg": 5.220076084136963,
+      "mean_actual_forward_m_s_after_settle": 0.05823178216814995,
+      "mean_absolute_foot_heading_left_right_deg": [
+        4.075010776519775,
+        1.0629221200942993
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.21344293653964996,
+        0.5122231245040894
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009573007933795452,
+      "mean_completed_swing_peak_left_right_m": [
+        0.0489470548927784,
+        0.03585631772875786
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04738019406795502,
+        0.005474903155118227
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        8.75
+      ],
+      "mean_settled_support_slip_m_s": 0.010762069374322891,
+      "mean_forward_displacement_m": 0.7659236192703247,
+      "max_lateral_drift_m": 0.028561940416693687,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058195810765028,
+          "max_lateral_drift_m": 0.02643108367919922,
+          "mean_body_lateral_m_s": 0.0009681476512923837,
+          "mean_world_velocity_m_s": [
+            0.05978256091475487,
+            -0.0009442124865017831
+          ],
+          "mean_heading_error_rad": 0.027744509279727936,
+          "completed_steps_left_right": [
+            8,
+            8
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04886382073163986,
+            0.03852340579032898
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05818267911672592,
+          "max_lateral_drift_m": 0.02533864974975586,
+          "mean_body_lateral_m_s": 0.000987062230706215,
+          "mean_world_velocity_m_s": [
+            0.05976758152246475,
+            -0.0009070853120647371
+          ],
+          "mean_heading_error_rad": 0.027447327971458435,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048979587852954865,
+            0.03480898588895798
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05828781798481941,
+          "max_lateral_drift_m": 0.026383042335510254,
+          "mean_body_lateral_m_s": 0.001021779142320156,
+          "mean_world_velocity_m_s": [
+            0.05987069383263588,
+            -0.000861553882714361
+          ],
+          "mean_heading_error_rad": 0.02722560241818428,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04895938187837601,
+            0.03501281887292862
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058260828256607056,
+          "max_lateral_drift_m": 0.028561940416693687,
+          "mean_body_lateral_m_s": 0.0009947610087692738,
+          "mean_world_velocity_m_s": [
+            0.05984288081526756,
+            -0.000887244357727468
+          ],
+          "mean_heading_error_rad": 0.02722172811627388,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04898543655872345,
+            0.03508006036281586
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "home",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.02420451119542122,
+        "worst_trial_mean_inward_deg": 0.7225767374038696,
+        "maximum_inward_deg": 3.449007749557495,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02421646937727928,
+            "minimum_gap_segment_time_s": 2.319999933242798,
+            "mean_inward_left_right_deg": [
+              0.17767304182052612,
+              0.7225767374038696
+            ],
+            "maximum_inward_deg": 3.4482150077819824,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02420451119542122,
+            "minimum_gap_segment_time_s": 2.319999933242798,
+            "mean_inward_left_right_deg": [
+              0.1775391697883606,
+              0.7221912741661072
+            ],
+            "maximum_inward_deg": 3.449007749557495,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02422221377491951,
+            "minimum_gap_segment_time_s": 2.319999933242798,
+            "mean_inward_left_right_deg": [
+              0.1777172088623047,
+              0.7219119071960449
+            ],
+            "maximum_inward_deg": 3.4462547302246094,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024229757487773895,
+            "minimum_gap_segment_time_s": 2.319999933242798,
+            "mean_inward_left_right_deg": [
+              0.17808011174201965,
+              0.7216324806213379
+            ],
+            "maximum_inward_deg": 3.4482581615448,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.009866230189800262,
+      "mean_support_time_left_right_s_after_settle": [
+        6.519994735717773,
+        6.349994659423828
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6150907874107361,
+        0.599053144454956
+      ],
+      "mean_per_trial_support_duty_difference": 0.016037672758102417,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        151.9508056640625,
+        147.53024291992188
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5073803663253784,
+        0.4926196336746216
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.014760710299015045,
+      "mean_signed_body_roll_deg": -0.36796510219573975,
+      "mean_body_roll_rms_deg": 2.748310089111328,
+      "max_absolute_body_roll_deg": 4.191738605499268,
+      "mean_actual_forward_m_s_after_settle": 0.11746368557214737,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.6713101863861084,
+        0.8892237544059753
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.17775239050388336,
+        0.7271267175674438
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009326377883553505,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04470177739858627,
+        0.03483554720878601
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04382040724158287,
+        0.005259760655462742
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.00997738353908062,
+      "mean_forward_displacement_m": 1.5010024309158325,
+      "max_lateral_drift_m": 0.0389704704284668,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11746565997600555,
+          "max_lateral_drift_m": 0.034091949462890625,
+          "mean_body_lateral_m_s": -0.0011761791538447142,
+          "mean_world_velocity_m_s": [
+            0.11974266916513443,
+            -0.0006587810348719358
+          ],
+          "mean_heading_error_rad": -0.006553980056196451,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04471438378095627,
+            0.03482148051261902
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11743675917387009,
+          "max_lateral_drift_m": 0.03604316711425781,
+          "mean_body_lateral_m_s": -0.0012137398589402437,
+          "mean_world_velocity_m_s": [
+            0.11971735209226608,
+            -0.0006805934244766831
+          ],
+          "mean_heading_error_rad": -0.006707478780299425,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04471283406019211,
+            0.03489187732338905
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1174631118774414,
+          "max_lateral_drift_m": 0.03220701217651367,
+          "mean_body_lateral_m_s": -0.0012151694390922785,
+          "mean_world_velocity_m_s": [
+            0.11974108964204788,
+            -0.0007074937457218766
+          ],
+          "mean_heading_error_rad": -0.00648545240983367,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044695183634757996,
+            0.03497675433754921
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11748921126127243,
+          "max_lateral_drift_m": 0.0389704704284668,
+          "mean_body_lateral_m_s": -0.0011854079784825444,
+          "mean_world_velocity_m_s": [
+            0.11976342648267746,
+            -0.0006945198401808739
+          ],
+          "mean_heading_error_rad": -0.006332099437713623,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04468470811843872,
+            0.03465207666158676
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "lift",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.022666174918413162,
+        "worst_trial_mean_inward_deg": 0.4939524531364441,
+        "maximum_inward_deg": 2.8897130489349365,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.022666174918413162,
+            "minimum_gap_segment_time_s": 10.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.22387760877609253,
+              0.4938444197177887
+            ],
+            "maximum_inward_deg": 2.8896684646606445,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.0228753462433815,
+            "minimum_gap_segment_time_s": 10.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.22434641420841217,
+              0.4939524531364441
+            ],
+            "maximum_inward_deg": 2.8897130489349365,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02287529781460762,
+            "minimum_gap_segment_time_s": 10.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.22441385686397552,
+              0.49234527349472046
+            ],
+            "maximum_inward_deg": 2.889012575149536,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02287524938583374,
+            "minimum_gap_segment_time_s": 10.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.22438015043735504,
+              0.4862568974494934
+            ],
+            "maximum_inward_deg": 2.889303207397461,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.012544453144073486,
+      "mean_support_time_left_right_s_after_settle": [
+        7.079994201660156,
+        6.734994411468506
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6679205894470215,
+        0.6353737115859985
+      ],
+      "mean_per_trial_support_duty_difference": 0.032546982169151306,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.08660888671875,
+        145.93368530273438
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5119606256484985,
+        0.48803937435150146
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.023921236395835876,
+      "mean_signed_body_roll_deg": -0.865143895149231,
+      "mean_body_roll_rms_deg": 3.1802682876586914,
+      "max_absolute_body_roll_deg": 5.400807857513428,
+      "mean_actual_forward_m_s_after_settle": 0.059296559542417526,
+      "mean_absolute_foot_heading_left_right_deg": [
+        3.9024157524108887,
+        1.044500708580017
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.2242545336484909,
+        0.49278074502944946
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009120095521211624,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04833056405186653,
+        0.03578610718250275
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.045722536742687225,
+        0.0089145852252841
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        9.0
+      ],
+      "mean_settled_support_slip_m_s": 0.010357743129134178,
+      "mean_forward_displacement_m": 0.7762149572372437,
+      "max_lateral_drift_m": 0.028761863708496094,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05930325388908386,
+          "max_lateral_drift_m": 0.028761863708496094,
+          "mean_body_lateral_m_s": 0.0014416200574487448,
+          "mean_world_velocity_m_s": [
+            0.060872290283441544,
+            -0.0005052625201642513
+          ],
+          "mean_heading_error_rad": 0.02734954282641411,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04828701168298721,
+            0.035898707807064056
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05930190160870552,
+          "max_lateral_drift_m": 0.028415560722351074,
+          "mean_body_lateral_m_s": 0.001427086303010583,
+          "mean_world_velocity_m_s": [
+            0.0608675554394722,
+            -0.0005059742834419012
+          ],
+          "mean_heading_error_rad": 0.02716505154967308,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048336151987314224,
+            0.0358026959002018
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05929320305585861,
+          "max_lateral_drift_m": 0.02768508717417717,
+          "mean_body_lateral_m_s": 0.0014359512133523822,
+          "mean_world_velocity_m_s": [
+            0.06086299195885658,
+            -0.000500317255500704
+          ],
+          "mean_heading_error_rad": 0.027224048972129822,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048367392271757126,
+            0.03573991730809212
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05928788334131241,
+          "max_lateral_drift_m": 0.02410149574279785,
+          "mean_body_lateral_m_s": 0.0014354158192873001,
+          "mean_world_velocity_m_s": [
+            0.06086469069123268,
+            -0.0005156816332601011
+          ],
+          "mean_heading_error_rad": 0.027478240430355072,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04833168908953667,
+            0.035703111439943314
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "lift",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024099387228488922,
+        "worst_trial_mean_inward_deg": 0.8030000329017639,
+        "maximum_inward_deg": 3.430694103240967,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02413887530565262,
+            "minimum_gap_segment_time_s": 7.28000020980835,
+            "mean_inward_left_right_deg": [
+              0.1804310381412506,
+              0.8020434975624084
+            ],
+            "maximum_inward_deg": 3.4305849075317383,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02412976697087288,
+            "minimum_gap_segment_time_s": 7.28000020980835,
+            "mean_inward_left_right_deg": [
+              0.1804446280002594,
+              0.802325963973999
+            ],
+            "maximum_inward_deg": 3.430694103240967,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024099387228488922,
+            "minimum_gap_segment_time_s": 7.28000020980835,
+            "mean_inward_left_right_deg": [
+              0.1811017245054245,
+              0.8012158274650574
+            ],
+            "maximum_inward_deg": 3.425072193145752,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02412935346364975,
+            "minimum_gap_segment_time_s": 7.28000020980835,
+            "mean_inward_left_right_deg": [
+              0.18063189089298248,
+              0.8030000329017639
+            ],
+            "maximum_inward_deg": 3.427565574645996,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.01022399589419365,
+      "mean_support_time_left_right_s_after_settle": [
+        6.559994697570801,
+        6.389995098114014
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6188643574714661,
+        0.602826714515686
+      ],
+      "mean_per_trial_support_duty_difference": 0.016037672758102417,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        151.77809143066406,
+        148.5251007080078
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.505416214466095,
+        0.49458378553390503
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.010832428932189941,
+      "mean_signed_body_roll_deg": -0.3159642219543457,
+      "mean_body_roll_rms_deg": 2.693161964416504,
+      "max_absolute_body_roll_deg": 4.543290615081787,
+      "mean_actual_forward_m_s_after_settle": 0.11781693249940872,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.6470258235931396,
+        0.9498228430747986
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.18065232038497925,
+        0.8070481419563293
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009576801210641861,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04459954425692558,
+        0.034375548362731934
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04209735617041588,
+        0.009412198327481747
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.010510801337659359,
+      "mean_forward_displacement_m": 1.5027680397033691,
+      "max_lateral_drift_m": 0.05114126205444336,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11782119423151016,
+          "max_lateral_drift_m": 0.05114126205444336,
+          "mean_body_lateral_m_s": -0.0005599064752459526,
+          "mean_world_velocity_m_s": [
+            0.12006646394729614,
+            0.0003141367342323065
+          ],
+          "mean_heading_error_rad": -0.00930256862193346,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04461907967925072,
+            0.03427232801914215
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11781764030456543,
+          "max_lateral_drift_m": 0.04930734634399414,
+          "mean_body_lateral_m_s": -0.0005663246265612543,
+          "mean_world_velocity_m_s": [
+            0.12006278336048126,
+            0.0003075221902690828
+          ],
+          "mean_heading_error_rad": -0.009301800280809402,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044611670076847076,
+            0.03429632633924484
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1178102195262909,
+          "max_lateral_drift_m": 0.044341087341308594,
+          "mean_body_lateral_m_s": -0.0005311330314725637,
+          "mean_world_velocity_m_s": [
+            0.12005060166120529,
+            0.0002853623009286821
+          ],
+          "mean_heading_error_rad": -0.008809712715446949,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044566940516233444,
+            0.03454025089740753
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1178186759352684,
+          "max_lateral_drift_m": 0.04880714416503906,
+          "mean_body_lateral_m_s": -0.0005598015268333256,
+          "mean_world_velocity_m_s": [
+            0.12006321549415588,
+            0.000312265008687973
+          ],
+          "mean_heading_error_rad": -0.009285954758524895,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04460049048066139,
+            0.03439329192042351
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "spread",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024276044219732285,
+        "worst_trial_mean_inward_deg": 0.5271824598312378,
+        "maximum_inward_deg": 3.497899293899536,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024339545518159866,
+            "minimum_gap_segment_time_s": 6.179999828338623,
+            "mean_inward_left_right_deg": [
+              0.233512282371521,
+              0.5148592591285706
+            ],
+            "maximum_inward_deg": 3.192409038543701,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02431406080722809,
+            "minimum_gap_segment_time_s": 6.199999809265137,
+            "mean_inward_left_right_deg": [
+              0.2335311323404312,
+              0.516609251499176
+            ],
+            "maximum_inward_deg": 3.223863124847412,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024292513728141785,
+            "minimum_gap_segment_time_s": 6.179999828338623,
+            "mean_inward_left_right_deg": [
+              0.23278817534446716,
+              0.5192562341690063
+            ],
+            "maximum_inward_deg": 3.2418367862701416,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024276044219732285,
+            "minimum_gap_segment_time_s": 6.179999828338623,
+            "mean_inward_left_right_deg": [
+              0.2324981391429901,
+              0.5271824598312378
+            ],
+            "maximum_inward_deg": 3.497899293899536,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.011687778867781162,
+      "mean_support_time_left_right_s_after_settle": [
+        7.079994201660156,
+        6.724994659423828
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6679206490516663,
+        0.6344302892684937
+      ],
+      "mean_per_trial_support_duty_difference": 0.0334903746843338,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.06494140625,
+        145.69046020507812
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5123419761657715,
+        0.4876580238342285
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.024683959782123566,
+      "mean_signed_body_roll_deg": -0.8371486663818359,
+      "mean_body_roll_rms_deg": 3.222881317138672,
+      "max_absolute_body_roll_deg": 5.411191463470459,
+      "mean_actual_forward_m_s_after_settle": 0.058801256120204926,
+      "mean_absolute_foot_heading_left_right_deg": [
+        3.8779640197753906,
+        1.0359587669372559
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.23308250308036804,
+        0.5225898623466492
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008630694821476936,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04868479073047638,
+        0.03699701279401779
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.046361736953258514,
+        0.005473307799547911
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        8.5
+      ],
+      "mean_settled_support_slip_m_s": 0.009589050896465778,
+      "mean_forward_displacement_m": 0.7693121433258057,
+      "max_lateral_drift_m": 0.032621145248413086,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05879008769989014,
+          "max_lateral_drift_m": 0.025830984115600586,
+          "mean_body_lateral_m_s": 0.001151084783487022,
+          "mean_world_velocity_m_s": [
+            0.06034684553742409,
+            -0.0007897848845459521
+          ],
+          "mean_heading_error_rad": 0.02770734578371048,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04870579391717911,
+            0.03532501682639122
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05878468230366707,
+          "max_lateral_drift_m": 0.027550989761948586,
+          "mean_body_lateral_m_s": 0.0011292040580883622,
+          "mean_world_velocity_m_s": [
+            0.06034097820520401,
+            -0.0007985471747815609
+          ],
+          "mean_heading_error_rad": 0.027454528957605362,
+          "completed_steps_left_right": [
+            8,
+            8
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04867655038833618,
+            0.0387883186340332
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05882186442613602,
+          "max_lateral_drift_m": 0.026076674461364746,
+          "mean_body_lateral_m_s": 0.0011558715486899018,
+          "mean_world_velocity_m_s": [
+            0.060380611568689346,
+            -0.0007692695944570005
+          ],
+          "mean_heading_error_rad": 0.027414027601480484,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048673152923583984,
+            0.03506139665842056
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05880838632583618,
+          "max_lateral_drift_m": 0.032621145248413086,
+          "mean_body_lateral_m_s": 0.0011792359873652458,
+          "mean_world_velocity_m_s": [
+            0.0603535957634449,
+            -0.0006774266366846859
+          ],
+          "mean_heading_error_rad": 0.026242898777127266,
+          "completed_steps_left_right": [
+            8,
+            8
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04868367314338684,
+            0.03881332278251648
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "spread",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024395287036895752,
+        "worst_trial_mean_inward_deg": 0.6795031428337097,
+        "maximum_inward_deg": 3.257875442504883,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02439885213971138,
+            "minimum_gap_segment_time_s": 6.860000133514404,
+            "mean_inward_left_right_deg": [
+              0.18254977464675903,
+              0.6793685555458069
+            ],
+            "maximum_inward_deg": 3.2545371055603027,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024398092180490494,
+            "minimum_gap_segment_time_s": 6.860000133514404,
+            "mean_inward_left_right_deg": [
+              0.18346905708312988,
+              0.6794067621231079
+            ],
+            "maximum_inward_deg": 3.257875442504883,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024404805153608322,
+            "minimum_gap_segment_time_s": 6.860000133514404,
+            "mean_inward_left_right_deg": [
+              0.18281635642051697,
+              0.6789047718048096
+            ],
+            "maximum_inward_deg": 3.2534632682800293,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024395287036895752,
+            "minimum_gap_segment_time_s": 6.860000133514404,
+            "mean_inward_left_right_deg": [
+              0.18322770297527313,
+              0.6795031428337097
+            ],
+            "maximum_inward_deg": 3.254776954650879,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.00958598218858242,
+      "mean_support_time_left_right_s_after_settle": [
+        6.409995079040527,
+        6.259994983673096
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6047134399414062,
+        0.590562641620636
+      ],
+      "mean_per_trial_support_duty_difference": 0.014150828123092651,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        151.7053985595703,
+        147.67202758789062
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5067362785339355,
+        0.49326375126838684
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.013472490012645721,
+      "mean_signed_body_roll_deg": -0.4115135371685028,
+      "mean_body_roll_rms_deg": 2.82129168510437,
+      "max_absolute_body_roll_deg": 4.617916584014893,
+      "mean_actual_forward_m_s_after_settle": 0.11737298220396042,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.6868274211883545,
+        0.865655779838562
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.18301574885845184,
+        0.6835708618164062
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008525509387254715,
+      "mean_completed_swing_peak_left_right_m": [
+        0.044989053159952164,
+        0.035403069108724594
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.044159069657325745,
+        0.00555811682716012
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.009005390107631683,
+      "mean_forward_displacement_m": 1.499192237854004,
+      "max_lateral_drift_m": 0.03959369659423828,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11737041920423508,
+          "max_lateral_drift_m": 0.035617828369140625,
+          "mean_body_lateral_m_s": -0.0009611211717128754,
+          "mean_world_velocity_m_s": [
+            0.11960775405168533,
+            -0.0004261908179614693
+          ],
+          "mean_heading_error_rad": -0.006880238652229309,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.045030880719423294,
+            0.03544244542717934
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1173812672495842,
+          "max_lateral_drift_m": 0.039340972900390625,
+          "mean_body_lateral_m_s": -0.000903964857570827,
+          "mean_world_velocity_m_s": [
+            0.11961441487073898,
+            -0.00043256793287582695
+          ],
+          "mean_heading_error_rad": -0.006329275202006102,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04499071463942528,
+            0.03556524217128754
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11735568940639496,
+          "max_lateral_drift_m": 0.03959369659423828,
+          "mean_body_lateral_m_s": -0.0009641712531447411,
+          "mean_world_velocity_m_s": [
+            0.11959023028612137,
+            -0.00045485401642508805
+          ],
+          "mean_heading_error_rad": -0.006668777205049992,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.0449264794588089,
+            0.035188715904951096
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11738455295562744,
+          "max_lateral_drift_m": 0.03628253936767578,
+          "mean_body_lateral_m_s": -0.0009234670433215797,
+          "mean_world_velocity_m_s": [
+            0.11961855739355087,
+            -0.0004320430161897093
+          ],
+          "mean_heading_error_rad": -0.006491999141871929,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.045008134096860886,
+            0.035415876656770706
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "lift_spread",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.02415631338953972,
+        "worst_trial_mean_inward_deg": 0.5317438244819641,
+        "maximum_inward_deg": 2.970919132232666,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02415631338953972,
+            "minimum_gap_segment_time_s": 1.9800000190734863,
+            "mean_inward_left_right_deg": [
+              0.21874432265758514,
+              0.5300856232643127
+            ],
+            "maximum_inward_deg": 2.9587454795837402,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024242687970399857,
+            "minimum_gap_segment_time_s": 1.9800000190734863,
+            "mean_inward_left_right_deg": [
+              0.2183780074119568,
+              0.5317438244819641
+            ],
+            "maximum_inward_deg": 2.970919132232666,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02439817413687706,
+            "minimum_gap_segment_time_s": 1.9800000190734863,
+            "mean_inward_left_right_deg": [
+              0.21840731799602509,
+              0.5306954979896545
+            ],
+            "maximum_inward_deg": 2.9610605239868164,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024427004158496857,
+            "minimum_gap_segment_time_s": 1.9800000190734863,
+            "mean_inward_left_right_deg": [
+              0.21847517788410187,
+              0.5306094288825989
+            ],
+            "maximum_inward_deg": 2.9627983570098877,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.013743151910603046,
+      "mean_support_time_left_right_s_after_settle": [
+        7.079994201660156,
+        6.71999454498291
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6679206490516663,
+        0.6339585781097412
+      ],
+      "mean_per_trial_support_duty_difference": 0.03396207094192505,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.22332763671875,
+        145.4937744140625
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5129379034042358,
+        0.4870620369911194
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.025875836610794067,
+      "mean_signed_body_roll_deg": -0.7633113861083984,
+      "mean_body_roll_rms_deg": 3.2335023880004883,
+      "max_absolute_body_roll_deg": 5.372291564941406,
+      "mean_actual_forward_m_s_after_settle": 0.05860568583011627,
+      "mean_absolute_foot_heading_left_right_deg": [
+        3.9563939571380615,
+        0.9937098026275635
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.21850121021270752,
+        0.5322402119636536
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008197122253477573,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04898899421095848,
+        0.03524584323167801
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04798160120844841,
+        0.007421090267598629
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        9.0
+      ],
+      "mean_settled_support_slip_m_s": 0.010209193453192711,
+      "mean_forward_displacement_m": 0.76565021276474,
+      "max_lateral_drift_m": 0.029859066009521484,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05857975408434868,
+          "max_lateral_drift_m": 0.026204051449894905,
+          "mean_body_lateral_m_s": 0.0013397422153502703,
+          "mean_world_velocity_m_s": [
+            0.060128845274448395,
+            -0.0006133997812867165
+          ],
+          "mean_heading_error_rad": 0.028130585327744484,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048969753086566925,
+            0.035264745354652405
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058641333132982254,
+          "max_lateral_drift_m": 0.02618694305419922,
+          "mean_body_lateral_m_s": 0.001362042617984116,
+          "mean_world_velocity_m_s": [
+            0.06019366905093193,
+            -0.0005858432850800455
+          ],
+          "mean_heading_error_rad": 0.028033336624503136,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.049026068300008774,
+            0.0354885496199131
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05860140174627304,
+          "max_lateral_drift_m": 0.029859066009521484,
+          "mean_body_lateral_m_s": 0.0013179259840399027,
+          "mean_world_velocity_m_s": [
+            0.0601489283144474,
+            -0.0006314044585451484
+          ],
+          "mean_heading_error_rad": 0.028053278103470802,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04894517362117767,
+            0.034962691366672516
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058600254356861115,
+          "max_lateral_drift_m": 0.025597095489501953,
+          "mean_body_lateral_m_s": 0.0013609742745757103,
+          "mean_world_velocity_m_s": [
+            0.06015012413263321,
+            -0.0005822856328450143
+          ],
+          "mean_heading_error_rad": 0.027966881170868874,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04901498183608055,
+            0.035267382860183716
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "lift_spread",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024220306426286697,
+        "worst_trial_mean_inward_deg": 0.7676767706871033,
+        "maximum_inward_deg": 3.4275336265563965,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02422468736767769,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.1698029786348343,
+              0.7623523473739624
+            ],
+            "maximum_inward_deg": 3.4235751628875732,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024221453815698624,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.16942477226257324,
+              0.7665405869483948
+            ],
+            "maximum_inward_deg": 3.4275336265563965,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024223342537879944,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.17013724148273468,
+              0.7639210820198059
+            ],
+            "maximum_inward_deg": 3.426377296447754,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024220306426286697,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.16950486600399017,
+              0.7676767706871033
+            ],
+            "maximum_inward_deg": 3.4253830909729004,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.010073416866362095,
+      "mean_support_time_left_right_s_after_settle": [
+        6.519994735717773,
+        6.314994812011719
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6150907874107361,
+        0.5957512855529785
+      ],
+      "mean_per_trial_support_duty_difference": 0.019339531660079956,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        152.67576599121094,
+        146.77169799804688
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.509858250617981,
+        0.49014174938201904
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.01971650868654251,
+      "mean_signed_body_roll_deg": -0.31708821654319763,
+      "mean_body_roll_rms_deg": 2.779125690460205,
+      "max_absolute_body_roll_deg": 4.288074970245361,
+      "mean_actual_forward_m_s_after_settle": 0.1171504557132721,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.7491283416748047,
+        0.9018095135688782
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.16971749067306519,
+        0.7700402140617371
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009277286939322948,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04508986696600914,
+        0.03501644730567932
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.044491369277238846,
+        0.01123435702174902
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.009375040419399738,
+      "mean_forward_displacement_m": 1.5008375644683838,
+      "max_lateral_drift_m": 0.03571599721908569,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1171574518084526,
+          "max_lateral_drift_m": 0.03543853759765625,
+          "mean_body_lateral_m_s": -0.0013818808365613222,
+          "mean_world_velocity_m_s": [
+            0.11940330266952515,
+            -0.0006541042821481824
+          ],
+          "mean_heading_error_rad": -0.008196154609322548,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.045078374445438385,
+            0.03509798273444176
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11713667213916779,
+          "max_lateral_drift_m": 0.03302502632141113,
+          "mean_body_lateral_m_s": -0.001402072492055595,
+          "mean_world_velocity_m_s": [
+            0.11937995254993439,
+            -0.0006390945054590702
+          ],
+          "mean_heading_error_rad": -0.008446712978184223,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04510756582021713,
+            0.03488966450095177
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11716403812170029,
+          "max_lateral_drift_m": 0.03184521198272705,
+          "mean_body_lateral_m_s": -0.0013790364610031247,
+          "mean_world_velocity_m_s": [
+            0.1193980798125267,
+            -0.0006574635044671595
+          ],
+          "mean_heading_error_rad": -0.008098207414150238,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04507311433553696,
+            0.03515919670462608
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11714368313550949,
+          "max_lateral_drift_m": 0.03571599721908569,
+          "mean_body_lateral_m_s": -0.0014067571610212326,
+          "mean_world_velocity_m_s": [
+            0.11938364058732986,
+            -0.0006309926393441856
+          ],
+          "mean_heading_error_rad": -0.008563169278204441,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04510040581226349,
+            0.034918949007987976
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "full_lift",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024522580206394196,
+        "worst_trial_mean_inward_deg": 0.5129919052124023,
+        "maximum_inward_deg": 3.1672861576080322,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024586766958236694,
+            "minimum_gap_segment_time_s": 11.779999732971191,
+            "mean_inward_left_right_deg": [
+              0.22442100942134857,
+              0.5100453495979309
+            ],
+            "maximum_inward_deg": 3.1147570610046387,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024569548666477203,
+            "minimum_gap_segment_time_s": 11.779999732971191,
+            "mean_inward_left_right_deg": [
+              0.22413404285907745,
+              0.5126767754554749
+            ],
+            "maximum_inward_deg": 3.1572141647338867,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024586662650108337,
+            "minimum_gap_segment_time_s": 11.779999732971191,
+            "mean_inward_left_right_deg": [
+              0.22382916510105133,
+              0.5129919052124023
+            ],
+            "maximum_inward_deg": 3.1672861576080322,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024522580206394196,
+            "minimum_gap_segment_time_s": 11.779999732971191,
+            "mean_inward_left_right_deg": [
+              0.22398589551448822,
+              0.5126534700393677
+            ],
+            "maximum_inward_deg": 3.1558573246002197,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.013468250632286072,
+      "mean_support_time_left_right_s_after_settle": [
+        7.084994316101074,
+        6.684994697570801
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6683923006057739,
+        0.6306567192077637
+      ],
+      "mean_per_trial_support_duty_difference": 0.03773564100265503,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.60581970214844,
+        145.2232208251953
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5140257477760315,
+        0.4859742522239685
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.02805148810148239,
+      "mean_signed_body_roll_deg": -0.7709639072418213,
+      "mean_body_roll_rms_deg": 3.145608901977539,
+      "max_absolute_body_roll_deg": 5.029921054840088,
+      "mean_actual_forward_m_s_after_settle": 0.058521151542663574,
+      "mean_absolute_foot_heading_left_right_deg": [
+        4.021571159362793,
+        1.0808773040771484
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.22409257292747498,
+        0.5149263143539429
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008852910250425339,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04881545528769493,
+        0.03534720465540886
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04736419394612312,
+        0.009196186438202858
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        9.0
+      ],
+      "mean_settled_support_slip_m_s": 0.009944354183971882,
+      "mean_forward_displacement_m": 0.7669681310653687,
+      "max_lateral_drift_m": 0.029069900512695312,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058517664670944214,
+          "max_lateral_drift_m": 0.028717756271362305,
+          "mean_body_lateral_m_s": 0.0009050631197169423,
+          "mean_world_velocity_m_s": [
+            0.06008436530828476,
+            -0.0009160987683571875
+          ],
+          "mean_heading_error_rad": 0.026152856647968292,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048832688480615616,
+            0.035523880273103714
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058523990213871,
+          "max_lateral_drift_m": 0.028777122497558594,
+          "mean_body_lateral_m_s": 0.0009049804648384452,
+          "mean_world_velocity_m_s": [
+            0.0600871704518795,
+            -0.0009079881710931659
+          ],
+          "mean_heading_error_rad": 0.02600391022861004,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04880768060684204,
+            0.03521842509508133
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05852719396352768,
+          "max_lateral_drift_m": 0.026109695434570312,
+          "mean_body_lateral_m_s": 0.0008934605866670609,
+          "mean_world_velocity_m_s": [
+            0.06008988246321678,
+            -0.0009213802986778319
+          ],
+          "mean_heading_error_rad": 0.026023637503385544,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04881265386939049,
+            0.03537522256374359
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.0585157535970211,
+          "max_lateral_drift_m": 0.029069900512695312,
+          "mean_body_lateral_m_s": 0.0008980275015346706,
+          "mean_world_velocity_m_s": [
+            0.06008075550198555,
+            -0.0009182750945910811
+          ],
+          "mean_heading_error_rad": 0.026057420298457146,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04880879819393158,
+            0.0352712906897068
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "full_lift",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024670366197824478,
+        "worst_trial_mean_inward_deg": 0.6934642195701599,
+        "maximum_inward_deg": 3.4389679431915283,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024670366197824478,
+            "minimum_gap_segment_time_s": 11.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.18750876188278198,
+              0.6917240619659424
+            ],
+            "maximum_inward_deg": 3.4365592002868652,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02467714622616768,
+            "minimum_gap_segment_time_s": 11.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.18749560415744781,
+              0.6934642195701599
+            ],
+            "maximum_inward_deg": 3.4343321323394775,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024670980870723724,
+            "minimum_gap_segment_time_s": 11.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.18743625283241272,
+              0.6921266317367554
+            ],
+            "maximum_inward_deg": 3.436551809310913,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024675965309143066,
+            "minimum_gap_segment_time_s": 11.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.18807512521743774,
+              0.6912858486175537
+            ],
+            "maximum_inward_deg": 3.4389679431915283,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.009544705040752888,
+      "mean_support_time_left_right_s_after_settle": [
+        6.49999475479126,
+        6.379994869232178
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6132040023803711,
+        0.6018832921981812
+      ],
+      "mean_per_trial_support_duty_difference": 0.011320710182189941,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        151.6288299560547,
+        147.99807739257812
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5060587525367737,
+        0.49394121766090393
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.01211758702993393,
+      "mean_signed_body_roll_deg": -0.3665607273578644,
+      "mean_body_roll_rms_deg": 2.7221016883850098,
+      "max_absolute_body_roll_deg": 4.473246097564697,
+      "mean_actual_forward_m_s_after_settle": 0.11754313111305237,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.6383562088012695,
+        0.8626305460929871
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.18762892484664917,
+        0.696591317653656
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009071740321815014,
+      "mean_completed_swing_peak_left_right_m": [
+        0.0447220578789711,
+        0.03517735376954079
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.043243762105703354,
+        0.011757518164813519
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.011408133432269096,
+      "mean_forward_displacement_m": 1.5012385845184326,
+      "max_lateral_drift_m": 0.04337930679321289,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11754480749368668,
+          "max_lateral_drift_m": 0.04337930679321289,
+          "mean_body_lateral_m_s": -0.0008879200322553515,
+          "mean_world_velocity_m_s": [
+            0.11981979012489319,
+            -0.0004267586045898497
+          ],
+          "mean_heading_error_rad": -0.00616811029613018,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04472687467932701,
+            0.03515060991048813
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11754787713289261,
+          "max_lateral_drift_m": 0.03601276874542236,
+          "mean_body_lateral_m_s": -0.000812910555396229,
+          "mean_world_velocity_m_s": [
+            0.1198052391409874,
+            -0.0004043491499032825
+          ],
+          "mean_heading_error_rad": -0.005657346453517675,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044683411717414856,
+            0.035234466195106506
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11755514144897461,
+          "max_lateral_drift_m": 0.0428231805562973,
+          "mean_body_lateral_m_s": -0.0008819911745376885,
+          "mean_world_velocity_m_s": [
+            0.11982828378677368,
+            -0.00041743426118046045
+          ],
+          "mean_heading_error_rad": -0.00618844386190176,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044740162789821625,
+            0.0351431705057621
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11752470582723618,
+          "max_lateral_drift_m": 0.04335808753967285,
+          "mean_body_lateral_m_s": -0.0008921479457058012,
+          "mean_world_velocity_m_s": [
+            0.11980030685663223,
+            -0.0004351733368821442
+          ],
+          "mean_heading_error_rad": -0.006146280560642481,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04473777860403061,
+            0.035181161016225815
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "full_spread",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024826951324939728,
+        "worst_trial_mean_inward_deg": 0.4940440058708191,
+        "maximum_inward_deg": 3.0277185440063477,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024886813014745712,
+            "minimum_gap_segment_time_s": 7.579999923706055,
+            "mean_inward_left_right_deg": [
+              0.23587925732135773,
+              0.48978284001350403
+            ],
+            "maximum_inward_deg": 2.90946102142334,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024862665683031082,
+            "minimum_gap_segment_time_s": 7.579999923706055,
+            "mean_inward_left_right_deg": [
+              0.23529575765132904,
+              0.4940440058708191
+            ],
+            "maximum_inward_deg": 3.0277185440063477,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024826951324939728,
+            "minimum_gap_segment_time_s": 7.579999923706055,
+            "mean_inward_left_right_deg": [
+              0.23508574068546295,
+              0.49294209480285645
+            ],
+            "maximum_inward_deg": 2.9882688522338867,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024858426302671432,
+            "minimum_gap_segment_time_s": 7.579999923706055,
+            "mean_inward_left_right_deg": [
+              0.2351071536540985,
+              0.49383148550987244
+            ],
+            "maximum_inward_deg": 3.023139238357544,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.013645311817526817,
+      "mean_support_time_left_right_s_after_settle": [
+        7.019994258880615,
+        6.739994525909424
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6622602939605713,
+        0.6358453631401062
+      ],
+      "mean_per_trial_support_duty_difference": 0.026414930820465088,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.61563110351562,
+        145.10923767089844
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5142378807067871,
+        0.48576217889785767
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.028475679457187653,
+      "mean_signed_body_roll_deg": -0.839053213596344,
+      "mean_body_roll_rms_deg": 3.2140960693359375,
+      "max_absolute_body_roll_deg": 5.510570526123047,
+      "mean_actual_forward_m_s_after_settle": 0.05851134657859802,
+      "mean_absolute_foot_heading_left_right_deg": [
+        3.939302921295166,
+        1.0192753076553345
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.23534199595451355,
+        0.494478702545166
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008843048475682735,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04865669086575508,
+        0.035011377185583115
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04748537018895149,
+        0.007094384171068668
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        9.0
+      ],
+      "mean_settled_support_slip_m_s": 0.009283231571316719,
+      "mean_forward_displacement_m": 0.7698487639427185,
+      "max_lateral_drift_m": 0.03055286407470703,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.0585152767598629,
+          "max_lateral_drift_m": 0.028008460998535156,
+          "mean_body_lateral_m_s": 0.0012818481773138046,
+          "mean_world_velocity_m_s": [
+            0.060078661888837814,
+            -0.0006049411022104323
+          ],
+          "mean_heading_error_rad": 0.026873620226979256,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04865958169102669,
+            0.03523769974708557
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05849992856383324,
+          "max_lateral_drift_m": 0.028458595275878906,
+          "mean_body_lateral_m_s": 0.001284020603634417,
+          "mean_world_velocity_m_s": [
+            0.06006016582250595,
+            -0.0005840891390107572
+          ],
+          "mean_heading_error_rad": 0.026556584984064102,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04864560067653656,
+            0.03490187227725983
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.0585177056491375,
+          "max_lateral_drift_m": 0.03055286407470703,
+          "mean_body_lateral_m_s": 0.0012911472003906965,
+          "mean_world_velocity_m_s": [
+            0.06007931008934975,
+            -0.0005743657238781452
+          ],
+          "mean_heading_error_rad": 0.026506640017032623,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048679523169994354,
+            0.03495510295033455
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058512479066848755,
+          "max_lateral_drift_m": 0.029114246368408203,
+          "mean_body_lateral_m_s": 0.001288791885599494,
+          "mean_world_velocity_m_s": [
+            0.06007225811481476,
+            -0.0005804973770864308
+          ],
+          "mean_heading_error_rad": 0.026571879163384438,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.048642054200172424,
+            0.03495083749294281
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "full_spread",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024121589958667755,
+        "worst_trial_mean_inward_deg": 0.7041237354278564,
+        "maximum_inward_deg": 3.238473415374756,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024137388914823532,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.17661504447460175,
+              0.7041237354278564
+            ],
+            "maximum_inward_deg": 3.238473415374756,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02412617951631546,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.17678388953208923,
+              0.7003629803657532
+            ],
+            "maximum_inward_deg": 3.2341275215148926,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024121589958667755,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.17682117223739624,
+              0.7038975358009338
+            ],
+            "maximum_inward_deg": 3.2368297576904297,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02413562685251236,
+            "minimum_gap_segment_time_s": 10.260000228881836,
+            "mean_inward_left_right_deg": [
+              0.1766396313905716,
+              0.7034549117088318
+            ],
+            "maximum_inward_deg": 3.237910270690918,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": 0.0,
+      "mean_per_trial_swing_peak_difference_m": 0.01003570482134819,
+      "mean_support_time_left_right_s_after_settle": [
+        6.49999475479126,
+        6.289995193481445
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6132040023803711,
+        0.5933928489685059
+      ],
+      "mean_per_trial_support_duty_difference": 0.019811183214187622,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        152.49427795410156,
+        147.01463317871094
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5091476440429688,
+        0.4908522963523865
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.01829540729522705,
+      "mean_signed_body_roll_deg": -0.36496561765670776,
+      "mean_body_roll_rms_deg": 2.775503635406494,
+      "max_absolute_body_roll_deg": 4.2071051597595215,
+      "mean_actual_forward_m_s_after_settle": 0.117218516767025,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.7195990085601807,
+        0.9137071371078491
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.1767149716615677,
+        0.708076536655426
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.008611993864178658,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04479926824569702,
+        0.03476356714963913
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04408952593803406,
+        0.008989080786705017
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.010078448802232742,
+      "mean_forward_displacement_m": 1.5021841526031494,
+      "max_lateral_drift_m": 0.03913545608520508,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11719163507223129,
+          "max_lateral_drift_m": 0.03913545608520508,
+          "mean_body_lateral_m_s": -0.0008337564067915082,
+          "mean_world_velocity_m_s": [
+            0.11939078569412231,
+            -0.00026012086891569197
+          ],
+          "mean_heading_error_rad": -0.00703885592520237,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044791512191295624,
+            0.0347137488424778
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.1172131672501564,
+          "max_lateral_drift_m": 0.03857215493917465,
+          "mean_body_lateral_m_s": -0.0008122551953420043,
+          "mean_world_velocity_m_s": [
+            0.11941436678171158,
+            -0.0002469840401317924
+          ],
+          "mean_heading_error_rad": -0.006980616133660078,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044787801802158356,
+            0.03486325591802597
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11723730713129044,
+          "max_lateral_drift_m": 0.03612375259399414,
+          "mean_body_lateral_m_s": -0.0008308792021125555,
+          "mean_world_velocity_m_s": [
+            0.11944015324115753,
+            -0.000248537166044116
+          ],
+          "mean_heading_error_rad": -0.00712073827162385,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044804103672504425,
+            0.03476761281490326
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11723195761442184,
+          "max_lateral_drift_m": 0.03719186782836914,
+          "mean_body_lateral_m_s": -0.000846446375362575,
+          "mean_world_velocity_m_s": [
+            0.1194361001253128,
+            -0.00026143569266423583
+          ],
+          "mean_heading_error_rad": -0.007146506104618311,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.044813670217990875,
+            0.03470965102314949
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "asymmetric",
+      "requested_forward_m_s": 0.06,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024797145277261734,
+        "worst_trial_mean_inward_deg": 0.47354385256767273,
+        "maximum_inward_deg": 2.7487452030181885,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024815194308757782,
+            "minimum_gap_segment_time_s": 3.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.24162545800209045,
+              0.47273266315460205
+            ],
+            "maximum_inward_deg": 2.747669219970703,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.025022633373737335,
+            "minimum_gap_segment_time_s": 3.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.241379514336586,
+              0.47354385256767273
+            ],
+            "maximum_inward_deg": 2.7453083992004395,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024797145277261734,
+            "minimum_gap_segment_time_s": 3.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.24113306403160095,
+              0.4723396301269531
+            ],
+            "maximum_inward_deg": 2.747814178466797,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024893347173929214,
+            "minimum_gap_segment_time_s": 3.380000114440918,
+            "mean_inward_left_right_deg": [
+              0.24171215295791626,
+              0.4731173813343048
+            ],
+            "maximum_inward_deg": 2.7487452030181885,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": null,
+      "mean_per_trial_swing_peak_difference_m": 0.013538307510316372,
+      "mean_support_time_left_right_s_after_settle": [
+        7.064993858337402,
+        6.729994297027588
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6665055751800537,
+        0.6349020004272461
+      ],
+      "mean_per_trial_support_duty_difference": 0.03160358965396881,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        153.53768920898438,
+        145.12535095214844
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.5140833258628845,
+        0.48591670393943787
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.028166621923446655,
+      "mean_signed_body_roll_deg": -0.8312438726425171,
+      "mean_body_roll_rms_deg": 3.2456490993499756,
+      "max_absolute_body_roll_deg": 5.541854381561279,
+      "mean_actual_forward_m_s_after_settle": 0.05890911817550659,
+      "mean_absolute_foot_heading_left_right_deg": [
+        3.8706932067871094,
+        0.9472783207893372
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.24146252870559692,
+        0.4729333519935608
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.00842661876231432,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04904506728053093,
+        0.03550676256418228
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04629380628466606,
+        0.008584925904870033
+      ],
+      "mean_completed_steps_left_right": [
+        8.0,
+        9.0
+      ],
+      "mean_settled_support_slip_m_s": 0.010194627568125725,
+      "mean_forward_displacement_m": 0.7711138725280762,
+      "max_lateral_drift_m": 0.028922557830810547,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058896590024232864,
+          "max_lateral_drift_m": 0.028922557830810547,
+          "mean_body_lateral_m_s": 0.001486311201006174,
+          "mean_world_velocity_m_s": [
+            0.060438185930252075,
+            -0.0004523387469816953
+          ],
+          "mean_heading_error_rad": 0.027654575183987617,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04902083799242973,
+            0.03551698103547096
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05891334265470505,
+          "max_lateral_drift_m": 0.025041580200195312,
+          "mean_body_lateral_m_s": 0.0014817878836765885,
+          "mean_world_velocity_m_s": [
+            0.06045703589916229,
+            -0.0004590282042045146
+          ],
+          "mean_heading_error_rad": 0.027685413137078285,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04910477250814438,
+            0.035572588443756104
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.05890282243490219,
+          "max_lateral_drift_m": 0.027028799057006836,
+          "mean_body_lateral_m_s": 0.0015022478764876723,
+          "mean_world_velocity_m_s": [
+            0.060446057468652725,
+            -0.00043934432324022055
+          ],
+          "mean_heading_error_rad": 0.027696657925844193,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.049070894718170166,
+            0.035541828721761703
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.058923713862895966,
+          "max_lateral_drift_m": 0.02811717987060547,
+          "mean_body_lateral_m_s": 0.0014484069542959332,
+          "mean_world_velocity_m_s": [
+            0.06046105921268463,
+            -0.0004871930577792227
+          ],
+          "mean_heading_error_rad": 0.02758845128118992,
+          "completed_steps_left_right": [
+            8,
+            9
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04898377135396004,
+            0.03539564833045006
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    },
+    {
+      "pose": "asymmetric",
+      "requested_forward_m_s": 0.12,
+      "trials": 4,
+      "survival_fraction": 1.0,
+      "walking_fraction": 1.0,
+      "all_gate_fraction": 1.0,
+      "foot_safety": {
+        "contract": "r27.foot_safety.v1",
+        "trials": 4,
+        "pass_count": 4,
+        "minimum_gap_m": 0.024425659328699112,
+        "worst_trial_mean_inward_deg": 0.7404894232749939,
+        "maximum_inward_deg": 3.4702253341674805,
+        "contact_steps": 0,
+        "crossing_steps": 0,
+        "trials_detail": [
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02445787563920021,
+            "minimum_gap_segment_time_s": 11.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.1804460734128952,
+              0.7398908138275146
+            ],
+            "maximum_inward_deg": 3.4702253341674805,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024425659328699112,
+            "minimum_gap_segment_time_s": 11.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.1803908795118332,
+              0.7404894232749939
+            ],
+            "maximum_inward_deg": 3.465200901031494,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.024427197873592377,
+            "minimum_gap_segment_time_s": 11.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.18052752315998077,
+              0.7383670806884766
+            ],
+            "maximum_inward_deg": 3.463724136352539,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          },
+          {
+            "passed": true,
+            "minimum_gap_m": 0.02443477138876915,
+            "minimum_gap_segment_time_s": 11.399999618530273,
+            "mean_inward_left_right_deg": [
+              0.18016104400157928,
+              0.7382087111473083
+            ],
+            "maximum_inward_deg": 3.4662322998046875,
+            "contact_steps": 0,
+            "crossing_steps": 0,
+            "settled_samples": 530
+          }
+        ]
+      },
+      "symmetric_straight_diagnostic_fraction": null,
+      "mean_per_trial_swing_peak_difference_m": 0.009994318708777428,
+      "mean_support_time_left_right_s_after_settle": [
+        6.479994773864746,
+        6.359994888305664
+      ],
+      "mean_support_duty_fraction_left_right": [
+        0.6113172173500061,
+        0.5999965071678162
+      ],
+      "mean_per_trial_support_duty_difference": 0.011320710182189941,
+      "mean_contact_force_magnitude_impulse_left_right_Ns": [
+        151.84341430664062,
+        147.72047424316406
+      ],
+      "mean_contact_force_magnitude_fraction_left_right": [
+        0.506881594657898,
+        0.49311840534210205
+      ],
+      "mean_per_trial_contact_load_magnitude_imbalance": 0.01376311480998993,
+      "mean_signed_body_roll_deg": -0.346185564994812,
+      "mean_body_roll_rms_deg": 2.803727388381958,
+      "max_absolute_body_roll_deg": 4.673746585845947,
+      "mean_actual_forward_m_s_after_settle": 0.11748390644788742,
+      "mean_absolute_foot_heading_left_right_deg": [
+        2.6657662391662598,
+        0.8617593050003052
+      ],
+      "mean_inward_toe_angle_left_right_deg": [
+        0.18038137257099152,
+        0.7441065311431885
+      ],
+      "post_settle_sample_count_per_trial": [
+        530.0,
+        530.0,
+        530.0,
+        530.0
+      ],
+      "mean_forward_rmse_m_s": 0.009072715416550636,
+      "mean_completed_swing_peak_left_right_m": [
+        0.04500977322459221,
+        0.03501545637845993
+      ],
+      "minimum_completed_swing_peak_left_right_m": [
+        0.04368845745921135,
+        0.00986060593277216
+      ],
+      "mean_completed_steps_left_right": [
+        10.0,
+        11.0
+      ],
+      "mean_settled_support_slip_m_s": 0.008838871493935585,
+      "mean_forward_displacement_m": 1.499428629875183,
+      "max_lateral_drift_m": 0.04073524475097656,
+      "trial_results": [
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.117478147149086,
+          "max_lateral_drift_m": 0.03699210286140442,
+          "mean_body_lateral_m_s": -0.0009689524304121733,
+          "mean_world_velocity_m_s": [
+            0.11973357200622559,
+            -0.0003780463302973658
+          ],
+          "mean_heading_error_rad": -0.007153409533202648,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04500295966863632,
+            0.035045843571424484
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11748894304037094,
+          "max_lateral_drift_m": 0.03808164596557617,
+          "mean_body_lateral_m_s": -0.0009598552132956684,
+          "mean_world_velocity_m_s": [
+            0.11974433064460754,
+            -0.0003561820194590837
+          ],
+          "mean_heading_error_rad": -0.007256709970533848,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.045034028589725494,
+            0.03499441221356392
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11747783422470093,
+          "max_lateral_drift_m": 0.03406858444213867,
+          "mean_body_lateral_m_s": -0.0009720496600493789,
+          "mean_world_velocity_m_s": [
+            0.11973177641630173,
+            -0.00040331584750674665
+          ],
+          "mean_heading_error_rad": -0.006977989803999662,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.04499555379152298,
+            0.035146914422512054
+          ]
+        },
+        {
+          "passed": true,
+          "survived": true,
+          "actual_forward_m_s": 0.11749070137739182,
+          "max_lateral_drift_m": 0.04073524475097656,
+          "mean_body_lateral_m_s": -0.0009774118661880493,
+          "mean_world_velocity_m_s": [
+            0.11974441260099411,
+            -0.00037471865653060377
+          ],
+          "mean_heading_error_rad": -0.007261545863002539,
+          "completed_steps_left_right": [
+            10,
+            11
+          ],
+          "mean_swing_peaks_left_right_m": [
+            0.045006562024354935,
+            0.03487465903162956
+          ]
+        }
+      ],
+      "scheduled_swing_scrape_fraction": 0.0,
+      "scheduled_swing_stall_fraction": 0.0
+    }
+  ],
+  "failure_counts": {
+    "tilt": 0,
+    "height": 0,
+    "ground": 0,
+    "self": 0,
+    "nonfinite": 0
+  },
+  "accepted": false,
+  "scope": "Exploratory first-episode forward matrix. No native-physics, turning, perturbation or hardware acceptance.",
+  "walking_definition": "Survive; mean actual speed >=80% of command after 1.4s; >=2 completed swings per foot; mean swing peaks >=20mm both feet; lateral drift <0.15m. Failed trials contribute no walking pass.",
+  "symmetric_straight_diagnostic_definition": "For symmetric held-arm poses only: existing walking gate; both mean completed peaks >=30mm; per-trial L/R peak gap <=5mm; inward toe yaw <=5deg each; body roll RMS <=3deg; support duty fraction difference <=0.10; contact-force-magnitude share difference <=0.10. Diagnostic targets, not deployment acceptance.",
+  "load_metric_note": "Integral of contact force magnitude from the existing smoothed sensor; a load-transfer proxy, not center-of-pressure or a complete dynamic balance criterion.",
+  "new_fast_target_m_s": 0.12,
+  "published_R25_limit_m_s": 0.12
+}

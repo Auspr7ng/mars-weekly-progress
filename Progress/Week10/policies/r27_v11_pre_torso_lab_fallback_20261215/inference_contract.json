@@ -1,0 +1,154 @@
+{
+  "schema": "sunday.week10.r27.observable.v1",
+  "reward_version": "r27.moving_home_turn_rehearsal.v11",
+  "observation_dim": 445,
+  "critic_dim": 108,
+  "action_dim": 22,
+  "applied_leg_outputs": 12,
+  "external_arm_targets": 10,
+  "control_hz": 50,
+  "history_length": 5,
+  "history_order": "term-major; oldest to newest; repeat initial frame on reset",
+  "terms": [
+    {
+      "name": "gyro",
+      "per_frame": 3,
+      "scale": 0.25
+    },
+    {
+      "name": "gravity",
+      "per_frame": 3,
+      "scale": 1.0
+    },
+    {
+      "name": "command",
+      "per_frame": 3,
+      "scale": 1.0
+    },
+    {
+      "name": "joint_pos",
+      "per_frame": 22,
+      "scale": 1.0
+    },
+    {
+      "name": "joint_vel",
+      "per_frame": 22,
+      "scale": 0.05
+    },
+    {
+      "name": "last_action",
+      "per_frame": 22,
+      "scale": 1.0
+    },
+    {
+      "name": "phase",
+      "per_frame": 2,
+      "scale": 1.0
+    },
+    {
+      "name": "heading",
+      "per_frame": 2,
+      "scale": 1.0
+    },
+    {
+      "name": "arm_reference",
+      "per_frame": 10,
+      "scale": 1.0
+    }
+  ],
+  "joint_order": [
+    "r_shoulder_roll",
+    "r_shoulder_pitch",
+    "r_elbow_yaw",
+    "r_elbow_pitch",
+    "r_wrist_yaw",
+    "l_shoulder_roll",
+    "l_shoulder_pitch",
+    "l_elbow_yaw",
+    "l_elbow_pitch",
+    "l_wrist_yaw",
+    "r_hip_roll",
+    "r_hip_pitch",
+    "r_thigh_yaw",
+    "r_knee_roll",
+    "r_ankle_roll",
+    "r_ankle_pitch",
+    "l_hip_roll",
+    "l_hip_pitch",
+    "l_thigh_yaw",
+    "l_knee_roll",
+    "l_ankle_roll",
+    "l_ankle_pitch"
+  ],
+  "raw_action_order": [
+    "r_shoulder_roll",
+    "r_shoulder_pitch",
+    "r_elbow_yaw",
+    "r_elbow_pitch",
+    "r_wrist_yaw",
+    "l_shoulder_roll",
+    "l_shoulder_pitch",
+    "l_elbow_yaw",
+    "l_elbow_pitch",
+    "l_wrist_yaw",
+    "r_hip_roll",
+    "r_hip_pitch",
+    "r_thigh_yaw",
+    "r_knee_roll",
+    "r_ankle_roll",
+    "r_ankle_pitch",
+    "l_hip_roll",
+    "l_hip_pitch",
+    "l_thigh_yaw",
+    "l_knee_roll",
+    "l_ankle_roll",
+    "l_ankle_pitch"
+  ],
+  "arm_reference_order": [
+    "r_shoulder_roll",
+    "r_shoulder_pitch",
+    "r_elbow_yaw",
+    "r_elbow_pitch",
+    "r_wrist_yaw",
+    "l_shoulder_roll",
+    "l_shoulder_pitch",
+    "l_elbow_yaw",
+    "l_elbow_pitch",
+    "l_wrist_yaw"
+  ],
+  "actor_body_linear_velocity": false,
+  "actor_unobserved_head_fingers": false,
+  "privileged_critic": "Unchanged R26 108 channels; full simulated q/dq, true body velocity, feet and arm references; one frame",
+  "encoder_step_rad": 0.0015339807878856412,
+  "velocity_alpha": 0.3,
+  "velocity_clip_rad_s": 10.0,
+  "velocity_source": "20 ms finite difference of quantized encoder offsets; zero at reset",
+  "gravity_frame": "body",
+  "gyro_frame": "body; rad/s before scaling",
+  "heading": "sin/cos(command-integrated relative target yaw minus body yaw); reset zero reference",
+  "sensor_assumptions": "Provisional simulation model; no real calibration or real-log parity claimed",
+  "simulation_only": true,
+  "hardware_release": false,
+  "accepted": false,
+  "source_checkpoint_sha256": "1dec7da1f252b5adbe3b71a20ec22730b45fdfa9f44ee237a9a771a0222b8ecd",
+  "actor_npz_sha256": "ec74f79cdb2fc7cf2ed2ff084c06137809c84e8c08490f5428a763cb870d116b",
+  "torchscript_sha256": "d7ceae08bfda5f9f2c144def35338568ab003daeac1e7c9d8231cc8e73cc02d8",
+  "onnx_sha256": "f39879fc4f99419f1d21ceb1b9f95e66a4ee4d69590d9d5e00e3565fdd47ce7f",
+  "normalization_included": true,
+  "normalization": "(observation-mean)/(std+0.01)",
+  "dtype": "float32",
+  "input_shape": [
+    "batch",
+    445
+  ],
+  "output_shape": [
+    "batch",
+    22
+  ],
+  "tensor_input_name": "observation",
+  "tensor_output_name": "raw_action",
+  "action_note": "Clip all22 outputs to[-1,1]; retain all22 clipped outputs in last_action history. Only columns10:22 drive legs through the archived filtering, slew and limits. Ten arm targets come from the external reference.",
+  "legacy_fallback": true,
+  "explicit_torso_angle_reward": false,
+  "new_torso_gates_passed": false
+}

@@ -1,0 +1,654 @@
+{
+  "checkpoint": "D:\\robotics\\mars-weekly-progress\\Progress\\Week10\\runs\\r27_moving_home_recovery_20261212_01\\round4_segment2\\model_199.pt",
+  "physics": "native MuJoCo",
+  "actor_device": "cpu",
+  "seconds_requested": 8.0,
+  "fixed_initial_phase": true,
+  "initial_observation_max_abs_error": 7.450580596923828e-09,
+  "cases": [
+    {
+      "pose": "home",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.057095057455979904,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.049569570563250606,
+        0.03329639409673455
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05126117808964403,
+        0.037247055418519186
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.5400300057024172,
+        3.4016970144366656
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.09858886003494263,
+        0.17956504970788956
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9297203063964844,
+        0.9610054790973663
+      ],
+      "max_lateral_drift_m": 0.026499867389875614,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.024587050574186017,
+        "mean_inward_left_right_deg": [
+          0.23396895347287172,
+          0.5205909666435816
+        ],
+        "maximum_inward_deg": 2.915560364348513,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "home",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.11664659770523697,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.045609835968264935,
+        0.033985435392510116
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04960789500314299,
+        0.03738284638097905
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.626752750923157,
+        2.898329767592163
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.08181232586503029,
+        0.1434719498668398
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9603684203965324
+      ],
+      "max_lateral_drift_m": 0.030670979743587422,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.024276673761680453,
+        "mean_inward_left_right_deg": [
+          0.16817572212005003,
+          0.6411450541161348
+        ],
+        "maximum_inward_deg": 3.0100051131752865,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "lift",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.05776538731339107,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04907180964885751,
+        0.03317814500673947
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05089657197022279,
+        0.0361920765940717
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.593820227276377,
+        3.1020175964319656
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.08736340999603272,
+        0.1662186657389005
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9292569518089294,
+        0.956471304098765
+      ],
+      "max_lateral_drift_m": 0.025402914027318032,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.025612375774593507,
+        "mean_inward_left_right_deg": [
+          0.21609081245401943,
+          0.5603800514320524
+        ],
+        "maximum_inward_deg": 3.115129716575782,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "lift",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.116293879529331,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04519676620243831,
+        0.03338548544477072
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04862892357165831,
+        0.035998449322369015
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.678845351542867,
+        2.3894027429153035
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.10439016936080796,
+        0.1564804826463972
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9557985237666539
+      ],
+      "max_lateral_drift_m": 0.033809371419632854,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.024447141689362482,
+        "mean_inward_left_right_deg": [
+          0.1837199432132073,
+          0.7632135687997271
+        ],
+        "maximum_inward_deg": 3.2304208863781647,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "spread",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.058225210701114416,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04894661860992873,
+        0.03425086705365962
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05086413743630667,
+        0.03751301045855893
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.7164852882139001,
+        3.1894006667271544
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.11487147659063339,
+        0.1478520631790161
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9328712105751038,
+        0.9512671132882436
+      ],
+      "max_lateral_drift_m": 0.02385537998698914,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.025924367485914424,
+        "mean_inward_left_right_deg": [
+          0.2408884469661066,
+          0.4977317598399871
+        ],
+        "maximum_inward_deg": 2.8768702903287733,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "spread",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.1178870321650032,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04503303645585467,
+        0.03494734293759994
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04884779967803184,
+        0.03775570353673495
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.619109745247274,
+        2.755402788051534
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.11187611307416644,
+        0.11452370562723704
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9576616542679923
+      ],
+      "max_lateral_drift_m": 0.03260828339798378,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.026071958816716992,
+        "mean_inward_left_right_deg": [
+          0.16151881509429847,
+          0.5679301727619293
+        ],
+        "maximum_inward_deg": 2.945834704163886,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "lift_spread",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.05899790457557373,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.048564064849347256,
+        0.03356518317837958
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05053769867756769,
+        0.036440215336762005
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.784744085436817,
+        2.732829672435282
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.10111254155635833,
+        0.15568323681751886
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9296396970748901,
+        0.9484503865242004
+      ],
+      "max_lateral_drift_m": 0.023429535892022596,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.026781776064012552,
+        "mean_inward_left_right_deg": [
+          0.20031447960795867,
+          0.5017076358926537
+        ],
+        "maximum_inward_deg": 2.880241073472872,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "lift_spread",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.11808972084612941,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.045144290543665436,
+        0.03338359716933576
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04849422118048622,
+        0.03596697014705829
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.577135024450513,
+        2.200072516844596
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.13460158024515426,
+        0.12699086431946074
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.953848055430821
+      ],
+      "max_lateral_drift_m": 0.03286383238053392,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.02598372946299718,
+        "mean_inward_left_right_deg": [
+          0.16829874807907297,
+          0.6396441569182563
+        ],
+        "maximum_inward_deg": 3.157001175782735,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "full_lift",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.0587035797633018,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04850055804936917,
+        0.033082556244466384
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05045396859003366,
+        0.036198940715670945
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.619777684001459,
+        2.929367113697637
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.104078871011734,
+        0.17078365137179694
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9148703217506409,
+        0.9549113015333811
+      ],
+      "max_lateral_drift_m": 0.026215282959376814,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.025629533697560644,
+        "mean_inward_left_right_deg": [
+          0.19980654982247967,
+          0.5828359390005373
+        ],
+        "maximum_inward_deg": 3.395394807257843,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "full_lift",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.11507675369340736,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04429051092670653,
+        0.03183741143949539
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04818827869703157,
+        0.03500760551063335
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.641395485783393,
+        2.349819514469556
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.17912474487509047,
+        0.13368896075657435
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9525113872119358
+      ],
+      "max_lateral_drift_m": 0.029952652214839,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.024774048553770654,
+        "mean_inward_left_right_deg": [
+          0.2136735610060246,
+          0.9180982970460246
+        ],
+        "maximum_inward_deg": 3.4415399356943337,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "full_spread",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.05851988399165733,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04826314833649337,
+        0.03475399995423843
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.050447155229124095,
+        0.03772830960616747
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.77934087714657,
+        3.0574071342116778
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.11651865094900131,
+        0.1287792647878329
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.931786572933197,
+        0.9491692284742991
+      ],
+      "max_lateral_drift_m": 0.027316411340033705,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.026444709140520273,
+        "mean_inward_left_right_deg": [
+          0.22834212756009828,
+          0.46054623819376755
+        ],
+        "maximum_inward_deg": 2.808481993351523,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "full_spread",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.11849157555171956,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04494954865506486,
+        0.03536795849532661
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04823973670952001,
+        0.037581955526200674
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.508840971442896,
+        2.265061947949813
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.11756841838359833,
+        0.12215009118829455
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9554896695273263
+      ],
+      "max_lateral_drift_m": 0.030984959918087134,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.027638208566291907,
+        "mean_inward_left_right_deg": [
+          0.1599471646067278,
+          0.5477384384685838
+        ],
+        "maximum_inward_deg": 2.9429891708518765,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "asymmetric",
+      "requested_forward_m_s": 0.06,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.06084643022196381,
+      "completed_steps_left_right": [
+        5,
+        6
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.05003239995191796,
+        0.03362170494157075
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.05182477371530057,
+        0.03657141252212628
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        1.614229426886963,
+        3.0955592388973336
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.12729160934686662,
+        0.14178922772407532
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        0.9623369932174682,
+        0.950910339752833
+      ],
+      "max_lateral_drift_m": 0.028899778840728325,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.02466322286509289,
+        "mean_inward_left_right_deg": [
+          0.3405690811306397,
+          0.46030696079154354
+        ],
+        "maximum_inward_deg": 2.6028579703563803,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    },
+    {
+      "pose": "asymmetric",
+      "requested_forward_m_s": 0.12,
+      "seconds_completed": 8.0,
+      "termination_reasons": [],
+      "mean_actual_forward_m_s_after_settle": 0.11838032885338844,
+      "completed_steps_left_right": [
+        7,
+        7
+      ],
+      "mean_completed_swing_peak_left_right_m": [
+        0.04439992422538301,
+        0.03322242189320545
+      ],
+      "mean_sole_center_height_at_clearance_peak_left_right_m": [
+        0.04814365941655537,
+        0.03558931963552817
+      ],
+      "mean_sole_tilt_at_clearance_peak_left_right_deg": [
+        3.8891265391811602,
+        2.2285738302146387
+      ],
+      "mean_absolute_knee_action_at_clearance_peak_left_right": [
+        0.12011378790651049,
+        0.13005554676055908
+      ],
+      "mean_absolute_ankle_action_at_clearance_peak_left_right": [
+        1.0,
+        0.9557641659464154
+      ],
+      "max_lateral_drift_m": 0.023781371320091928,
+      "exploratory_walking_pass": true,
+      "all_gates_pass": true,
+      "foot_safety": {
+        "passed": true,
+        "minimum_gap_m": 0.025051024125646824,
+        "mean_inward_left_right_deg": [
+          0.29840284423354746,
+          0.5639076864892624
+        ],
+        "maximum_inward_deg": 2.8990633330571454,
+        "contact_steps": 0,
+        "crossing_steps": 0
+      }
+    }
+  ],
+  "foot_safety_required": true,
+  "foot_safety_contract": {
+    "version": "r27.foot_safety.v1",
+    "minimum_gap_m": 0.02,
+    "maximum_mean_inward_deg": 3.0,
+    "maximum_inward_deg": 8.0,
+    "maximum_contact_steps": 0,
+    "maximum_crossing_steps": 0,
+    "gap_definition": "Signed conservative SAT separation of the two existing oriented foot collision boxes sampled every20ms",
+    "contact_definition": "Dedicated foot-pair sensor, including all10 physics substeps; native contacts checked each substep",
+    "angle_definition": "Inward toe yaw relative to body plus commanded foot-turn trajectory, after settling"
+  },
+  "accepted": false,
+  "scope": "Independent single-start held-pose forward check. Not a hardware release or full native balance acceptance."
+}

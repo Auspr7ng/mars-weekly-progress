@@ -1,0 +1,19 @@
+runs/
+.private/
+*.log
+
+# Live viewer telemetry and machine-specific process state
+/results/*_trace.jsonl
+/results/live_status.json
+/results/server_info.json
+/config/viser_delivery_status.json
+/config/detached_training_jobs.json
+/config/active_run.json
+/config/campaign_status.json
+/config/selected_policy.json
+/config/preview_policy.json
+/config/held_policy.json
+/config/previous_selected_policy*.json
+/config/github_delivery_status.json
+/config/release_review_manifest.json
+
