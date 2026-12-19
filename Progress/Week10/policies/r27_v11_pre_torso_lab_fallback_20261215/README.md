@@ -1,13 +1,13 @@
-# R27 v11 — 加躯干角度 reward 之前的实验备选
+# R27 v11 laboratory fallback before torso-angle training
 
-这是用户指定的旧版：`r27.moving_home_turn_rehearsal.v11`，`model_199.pt`。
-前进、后退、左右转、动作切换、脚间隙和碰撞通过了当时的完整仿真验收。
-**没有新增的躯干角度 reward，后倾仍存在；不满足后来新增的躯干验收。**
-V20 继续补训；这个包单独提供给实验室取用，不替换 V20 的自动验收和选模。
+This bundle contains the requested earlier version, `r27.moving_home_turn_rehearsal.v11`, from `model_199.pt`.
+Forward and reverse walking, left and right turns, transitions, foot clearance and collision checks passed the original full simulation evaluation.
+**This checkpoint predates the torso-angle reward, still leans backward and falls short of the later torso criteria.**
+The lab can use this bundle independently of V20 training, automated validation and model selection.
 
-## 从 main 获取模型
+## Get the model from main
 
-使用默认分支 `main`，保留仓库的 `Progress/Week4`、`Week6`、`Week7` 和 `Week10` 目录。
+Use the default branch, `main`, and keep the repository's `Progress/Week4`, `Week6`, `Week7` and `Week10` directories.
 
 ```bash
 git clone https://github.com/Auspr7ng/mars-weekly-progress.git
@@ -16,50 +16,50 @@ python policies/r27_v11_pre_torso_lab_fallback_20261215/infer.py --self-test
 python policies/r27_v11_pre_torso_lab_fallback_20261215/verify_package.py
 ```
 
-仅推理需要 NumPy；不需要训练环境或 CUDA。导出文件的归一化已内置：
+CPU inference requires only NumPy. The exports include observation normalization.
 
-| 文件 | 用途 |
+| File | Purpose |
 | --- | --- |
-| `policy.pt` | TorchScript；`torch.jit.load(..., map_location="cpu").eval()`，输入 float32 `[batch,445]` |
-| `policy.onnx` | ONNX opset17，输入 `observation`，输出 `raw_action`，动态 batch |
-| `actor.npz`、`infer.py` | NumPy 推理实现；便于现有实验程序接入 |
-| `model_199.pt` | 原始 RSL-RL 训练 checkpoint，不是 TorchScript |
-| `actor_contract.json`、`inference_contract.json` | 445维输入布局、22关节顺序、归一化与动作约定 |
-| `action_contract.json` | 原始关节 Home、残差幅度、滤波、速度和位置限制 |
-| `observation_reference.py` | 原始单帧缩放与5帧历史构建参考，不访问硬件 |
-| `dynamics/` | 训练时的模型与 Home 原件 |
-| `training_source.zip`、`run.json` | 已核对77个源文件哈希的原始训练快照和 reward 配置 |
-| `validation/`、`validation_summary.json` | 同一 checkpoint 的原始完整验收证据 |
-| `SHA256SUMS.txt` | 包内文件完整性校验 |
+| `policy.pt` | TorchScript export. Load with `torch.jit.load(..., map_location="cpu").eval()` and pass a float32 array of shape `[batch,445]`. |
+| `policy.onnx` | ONNX opset 17 export with a dynamic batch dimension, `observation` input and `raw_action` output. |
+| `actor.npz`, `infer.py` | NumPy inference for integration with existing experiment runners. |
+| `model_199.pt` | Original RSL-RL training checkpoint. |
+| `actor_contract.json`, `inference_contract.json` | Layout of the 445 inputs, order of the 22 joints, normalization and action conventions. |
+| `action_contract.json` | Original joint Home angles, residual scales, filtering, speed limits and position limits. |
+| `observation_reference.py` | Hardware-independent reference for scaling a single frame and building the five-frame history. |
+| `dynamics/` | Original training model and Home pose. |
+| `training_source.zip`, `run.json` | Original training snapshot and reward configuration, with hashes verified for 77 source files. |
+| `validation/`, `validation_summary.json` | Complete original validation records for this checkpoint. |
+| `SHA256SUMS.txt` | Package integrity checksums. |
 
-输入是按 term 分组的5帧历史，每个 term 内从旧到新；reset 重复首帧。
-**445输入，22原始输出，仅第10–21列的12个腿输出用于腿控制。**
-先裁剪全部22输出到 `[-1,1]`，完整22维裁剪输出用于 `last_action` 历史；手臂目标来自独立的10维 arm reference。
-关节位置是相对保存 Home 的弧度偏移，gyro 为 body frame rad/s 后乘0.25，关节速度乘0.05；其余约定见 contract。
-不要把命令速度作为真实状态输入，也不要按整帧交错拼接历史。
+The input groups five frames by observation term. Within each term, order samples from oldest to newest. On reset, fill the history with copies of the first frame.
+**The actor takes 445 inputs and produces 22 raw outputs. The 12 leg outputs in columns 10–21 control the legs.**
+Clip all 22 outputs to `[-1,1]` and use the full clipped vector for the `last_action` history. A separate 10-value arm reference supplies the arm targets.
+Joint positions are offsets from the stored Home angles in radians. Multiply body-frame gyro readings in rad/s by 0.25 and joint velocities by 0.05. See the contracts for the remaining conventions.
+Use measured state for state inputs and preserve the term-major history layout.
 
-## 仿真 Viser / Xbox
+## Viser and Xbox simulation
 
-在 `Progress/Week10` 下使用仓库 Week4 已兼容的 Python3.11 / CUDA 环境；依赖见 [Week4 requirements](../../../Week4/code/requirements.txt) 和 [Week6 requirements](../../../Week6/code/requirements.txt)。
+From `Progress/Week10`, use the Python 3.11 and CUDA environment already set up for Week 4. See the [Week 4 requirements](../../../Week4/code/requirements.txt) and [Week 6 requirements](../../../Week6/code/requirements.txt).
 
 ```bash
 python policies/r27_v11_pre_torso_lab_fallback_20261215/start_simulation.py --port 8090
 ```
 
-Windows 可设置 `WEEK10_PYTHON` 为已有环境的 python.exe，再运行 `open_v11_fallback.bat`。
-页面为 `http://127.0.0.1:8090/`。可选 Xbox 或 Browser panel，浏览器面板可设置七种手臂姿态、前后退与转向。
-Xbox 启动时居中摇杆并释放按钮以启用；左摇杆行走，右摇杆调手臂，B 停止。
-启动器只加载本包 checkpoint，不改当前训练选模。
+On Windows, set `WEEK10_PYTHON` to `python.exe` in the existing environment and run `open_v11_fallback.bat`.
+Open `http://127.0.0.1:8090/` and select Xbox or Browser panel. The browser panel offers seven arm poses, forward and reverse commands, and turns.
+To enable Xbox input, center both sticks and release the buttons at startup. Use the left stick for locomotion, the right stick for the arms and B to stop.
+The launcher previews this bundle's checkpoint independently of the active training selection.
 
-## 原始验收范围与已知限制
+## Original validation and known limitations
 
-三个强噪声种子9742/11742/22742 × 七种姿态 × 固定/运动手臂 × 每姿态4次起步：
+The original evaluation used three high-noise seeds (9742, 11742 and 22742), seven poses, held and moving arms, and four starts per pose.
 
-- 20秒前进336/336、后退168/168、动作切换的全部1512段通过。
-- 最小脚间隙21.158mm（门槛20mm）；最差平均内八2.880°，峰值4.783°；双脚接触和交叉均为0。
-- 20秒前进最大侧漂146.772mm（门槛150mm）。独立 native MuJoCo14/14通过。
-- 还有原始长程、随机起步与无噪声复核，详见原始 JSON。
+- All 336 twenty-second forward trials, 168 reverse trials and 1,512 transition segments passed.
+- The minimum foot gap was 21.158 mm against a 20 mm minimum. The worst mean toe-in was 2.880°, with a peak of 4.783°. There were zero foot-to-foot contacts or crossings.
+- The largest lateral drift in the 20-second forward trials was 146.772 mm against a 150 mm limit. All 14 independent native MuJoCo checks passed.
+- The original JSON files also contain the long-duration, randomized-start and noise-free checks.
 
-上述为已存档 rollout 的同模型哈希复核，不是今天重新跑完的强噪声测试。
-新增20秒静站及躯干角度标准不在旧验收范围内。后续诊断曾测得运动手臂后倾峰值约20.56°，见 [后倾记录](Known_Torso_Limitation.md)。
-此包没有实机标定或驱动验收；包含的是仿真模型、推理接口和仿真入口。
+These results come from archived rollouts verified against the same model hash.
+The 20-second standing and torso-angle criteria were added later. Follow-up diagnostics measured peak rearward lean of about 20.56° with moving arms. See the [torso limitation report](Known_Torso_Limitation.md).
+The bundle provides the simulation model, inference interface and simulation launcher. Hardware calibration and motor-runner validation are separate.
